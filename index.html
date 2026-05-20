@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Pranav Kulkarni, Java Full Stack Developer.">
+    <title>Pranav Kulkarni | Java Full stack </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a href="#home" class="brand" aria-label="Pranav Kulkarni home">
+                <span>PK</span>
+                <strong>Pranav Kulkarni</strong>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#internship" class="nav-link">Internship</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-shell">
+                <div class="hero-content reveal">
+                    <p class="eyebrow">Java Full Stack Developer</p>
+                    <h1>Pranav Kulkarni</h1>
+                    <h2>I build <span id="typing-text"></span><span class="typing-caret" aria-hidden="true"></span></h2>
+                    <p class="hero-copy">
+                        BE IT graduate focused on building clean, responsive, and scalable applications with Java,
+                        web technologies, and a problem-solving mindset.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-eye"></i>
+                            View Resume
+                        </a>
+                        <a class="btn btn-secondary" href="resume.pdf" download="Pranav-Kulkarni-Resume.pdf">
+                            <i class="fa-solid fa-download"></i>
+                            Download Resume
+                        </a>
+                    </div>
+                    <div class="hero-stats" aria-label="Professional highlights">
+                        <div>
+                            <span>BE IT</span>
+                            <small>Graduate</small>
+                        </div>
+                        <div>
+                            <span>7.47</span>
+                            <small>CGPA</small>
+                        </div>
+                        <div>
+                            <span>2024</span>
+                            <small>Internship</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal reveal-delay">
+                    <div class="image-frame">
+                        <img src="profile.jpg" alt="Portrait of Pranav Kulkarni">
+                    </div>
+                    <div class="floating-badge badge-top">
+                        <i class="fa-brands fa-java"></i>
+                        <span>Java</span>
+                    </div>
+                    <div class="floating-badge badge-bottom">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Full Stack</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading reveal">
+                <p class="eyebrow">About</p>
+                <h2>Focused on practical, reliable software</h2>
+            </div>
+            <div class="about-grid">
+                <article class="glass-panel about-card reveal">
+                    <p>
+                        I am a BE Information Technology graduate with a strong foundation in Java, SQL,
+                        HTML, CSS, and JavaScript. I enjoy turning requirements into responsive interfaces,
+                        structured application logic, and user-focused experiences that feel polished from
+                        the first interaction.
+                    </p>
+                    <p>
+                        My approach is grounded in problem solving, OOP concepts, clean implementation,
+                        and continuous learning. I am ready to contribute as a Java Full Stack Developer
+                        across front-end features, Java application logic, and collaborative engineering work.
+                    </p>
+                </article>
+
+                <div class="about-highlights reveal reveal-delay">
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <strong>BE IT Graduate</strong>
+                            <span>Sinhgad Institute of Technology, Lonavala</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <div>
+                            <strong>Full Stack Mindset</strong>
+                            <span>Java, web UI, logic, and responsive implementation</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <div>
+                            <strong>Problem Solver</strong>
+                            <span>Comfortable with OOP, DSA basics, and clean workflows</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Skills</p>
+                <h2>Technical skill set</h2>
+            </div>
+            <div class="skill-summary reveal">
+                <span>Programming</span>
+                <span>Web Development</span>
+                <span>Core CS</span>
+                <span>Developer Tools</span>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card reveal" data-skill="90" data-category="Programming">
+                    <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+                    <div class="skill-info">
+                        <h3>Java</h3>
+                        <p>Core Java, OOP, console apps, structured logic</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="82" data-category="Program">
+                    <div class="skill-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <div class="skill-info">
+                        <h3>Full Stack Java</h3>
+                        <p>Online program exposure with Java development</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="76" data-category="Backend">
+                    <div class="skill-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <div class="skill-info">
+                        <h3>Spring Boot</h3>
+                        <p>Backend development with Java application structure</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="76" data-category="Database">
+                    <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                    <div class="skill-info">
+                        <h3>SQL</h3>
+                        <p>Database basics, queries, and data handling</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="74" data-category="Database">
+                    <div class="skill-icon"><i class="fa-solid fa-plug"></i></div>
+                    <div class="skill-info">
+                        <h3>JDBC</h3>
+                        <p>Java database connectivity and CRUD operations</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="88" data-category="Web">
+                    <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                    <div class="skill-info">
+                        <h3>HTML5</h3>
+                        <p>Semantic layouts and accessible structure</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="84" data-category="Web">
+                    <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                    <div class="skill-info">
+                        <h3>CSS3</h3>
+                        <p>Responsive design, animations, modern UI</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="78" data-category="Web">
+                    <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+                    <div class="skill-info">
+                        <h3>JavaScript</h3>
+                        <p>DOM interaction, dynamic behavior, form logic</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="86" data-category="Concepts">
+                    <div class="skill-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <div class="skill-info">
+                        <h3>OOP</h3>
+                        <p>Object-oriented design and clean class logic</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="72" data-category="Concepts">
+                    <div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                    <div class="skill-info">
+                        <h3>DSA</h3>
+                        <p>Data structures, algorithms, and logic building</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="70" data-category="Concepts">
+                    <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <div class="skill-info">
+                        <h3>Computer Networks</h3>
+                        <p>Networking fundamentals and basic concepts</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="82" data-category="Tools">
+                    <div class="skill-icon"><i class="fa-brands fa-github"></i></div>
+                    <div class="skill-info">
+                        <h3>GitHub</h3>
+                        <p>Repository workflow and project collaboration</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="80" data-category="Tools">
+                    <div class="skill-icon"><i class="fa-solid fa-terminal"></i></div>
+                    <div class="skill-info">
+                        <h3>VS Code</h3>
+                        <p>Editor workflow, debugging, and extensions</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="77" data-category="Tools">
+                    <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <div class="skill-info">
+                        <h3>JDK & Eclipse</h3>
+                        <p>Java development environment and IDE usage</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+                <article class="skill-card reveal" data-skill="68" data-category="Certification">
+                    <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                    <div class="skill-info">
+                        <h3>Python Basics</h3>
+                        <p>Python for Data Science certification exposure</p>
+                    </div>
+                    <div class="progress-track"><span></span></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Projects</p>
+                <h2>Selected work</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card reveal" tabindex="0" data-project="emoji">
+                    <div class="project-topline">
+                        <span class="project-chip">Java / Web</span>
+                        <i class="fa-solid fa-face-smile"></i>
+                    </div>
+                    <h3>Emoji Game</h3>
+                    <p>
+                        A fun and interactive emoji-based game where users match or identify emojis.
+                        It focuses on logic building, UI interaction, and dynamic browser behavior.
+                    </p>
+                    <div class="tech-list">
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="text-btn details-trigger" type="button" data-project="emoji">
+                            Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <a href="https://github.com/pranavkulkarni007/emojigame" target="_blank" rel="noopener" class="github-btn">
+                            <i class="fa-brands fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0" data-project="pizza">
+                    <div class="project-topline">
+                        <span class="project-chip">Java</span>
+                        <i class="fa-solid fa-receipt"></i>
+                    </div>
+                    <h3>Pizza Billing App</h3>
+                    <p>
+                        A Java-based application that dynamically calculates pizza bills based on size,
+                        toppings, and extras using OOP concepts and clean logic implementation.
+                    </p>
+                    <div class="tech-list">
+                        <span>Java</span>
+                        <span>OOP</span>
+                        <span>Billing Logic</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="text-btn details-trigger" type="button" data-project="pizza">
+                            Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <a href="https://github.com/pranavkulkarni007/Pizzabilling-App-using-java-" target="_blank" rel="noopener" class="github-btn">
+                            <i class="fa-brands fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" tabindex="0" data-project="stress">
+                    <div class="project-topline">
+                        <span class="project-chip">UI Based</span>
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3>Stress Detection System UI</h3>
+                    <p>
+                        A responsive web interface concept for a stress detection workflow, designed
+                        to present prediction status, user inputs, and insight cards with clarity.
+                    </p>
+                    <div class="tech-list">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="text-btn details-trigger" type="button" data-project="stress">
+                            Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <a href="https://github.com/pranavkulkarni007" target="_blank" rel="noopener" class="github-btn">
+                            <i class="fa-brands fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Education</p>
+                <h2>Academic background</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021 - 2025</span>
+                        <h3>BE in Information Technology</h3>
+                        <p>Sinhgad Institute of Technology, Lonavala</p>
+                        <strong>CGPA: 7.47 / 10</strong>
+                    </div>
+                </article>
+                <article class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021</span>
+                        <h3>HSC</h3>
+                        <p>Maharashtra State Board, Parbhani</p>
+                        <strong>Score: 87%</strong>
+                    </div>
+                </article>
+                <article class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2019</span>
+                        <h3>SSC</h3>
+                        <p>Maharashtra State Board, Parbhani</p>
+                        <strong>Score: 68.8%</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="internship">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Internship</p>
+                <h2>Industry experience</h2>
+            </div>
+            <div class="internship-card reveal">
+                <div class="internship-meta">
+                    <span>Jan 2024 - Feb 2024</span>
+                    <strong>Remote</strong>
+                </div>
+                <div class="internship-main">
+                    <h3>Front-End Developer Intern</h3>
+                    <p class="company">Octanet Pvt. Ltd.</p>
+                    <ul>
+                        <li>Designed interactive and mobile-friendly user interfaces using HTML, CSS, and JavaScript.</li>
+                        <li>Improved visual consistency and user engagement through custom scripts and layout revisions.</li>
+                        <li>Practiced responsive development workflows for desktop and mobile experiences.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section resume-section" id="resume">
+            <div class="resume-panel reveal">
+                <div>
+                    <p class="eyebrow">Resume</p>
+                    <h2>View or download my resume</h2>
+                    <p>Open the resume in a new tab or download a local copy for review.</p>
+                </div>
+                <div class="resume-actions">
+                    <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener">
+                        <i class="fa-solid fa-file-lines"></i>
+                        View Resume
+                    </a>
+                    <a class="btn btn-secondary" href="resume.pdf" download="Pranav-Kulkarni-Resume.pdf">
+                        <i class="fa-solid fa-cloud-arrow-down"></i>
+                        Download Resume
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Contact</p>
+                <h2>Let us connect</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-list reveal">
+                    <a class="contact-item" href="mailto:pranavkulkarni.sit.it@gmail.com">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>pranavkulkarni.sit.it@gmail.com</span>
+                    </a>
+                    <a class="contact-item" href="tel:+918788600713">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>8788600713</span>
+                    </a>
+                    <a class="contact-item" href="https://www.linkedin.com/in/pranav-kulkarni-176544252" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a class="contact-item" href="https://github.com/pranavkulkarni007" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+
+                <form class="contact-form reveal reveal-delay" id="contact-form">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+                    <button class="btn btn-primary" type="submit">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Submit
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Pranav Kulkarni. All rights reserved.</p>
+        <div class="footer-socials">
+            <a href="https://github.com/pranavkulkarni007" target="_blank" rel="noopener" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/pranav-kulkarni-176544252" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+        </div>
+    </footer>
+
+    <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-overlay" data-close-modal></div>
+        <article class="modal-content">
+            <button class="modal-close" type="button" aria-label="Close project details" data-close-modal>
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="modal-chip" id="modal-tech"></span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-description"></p>
+            <ul id="modal-list"></ul>
+            <a id="modal-link" class="btn btn-primary" href="#" target="_blank" rel="noopener">
+                <i class="fa-brands fa-github"></i>
+                View on GitHub
+            </a>
+        </article>
+    </div>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
